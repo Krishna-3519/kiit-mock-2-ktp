@@ -1,2 +1,1 @@
-All Branching commands
-
+workflow of git with commands
